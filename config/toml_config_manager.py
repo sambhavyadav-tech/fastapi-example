@@ -277,7 +277,7 @@ def write_dotenv_file(
     log.info(
         "Dotenv for environment '%s' was successfully generated at '%s'! ✨",
         env.value,
-        str(dotenv_path.resolve()),
+        dotenv_path.resolve(),
     )
 
 
